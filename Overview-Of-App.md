@@ -18,3 +18,6 @@ The output of the app is a new slide in the slide deck supplied which contains t
 
 (Visual To Be Added)
 
+# How It Works
+
+A plan comprises a set of activities, usually in some sort of hierarchy.  The traditional way of visualising a plan is on a GANTT Chart....
